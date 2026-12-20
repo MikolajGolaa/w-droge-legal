@@ -1,136 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FFF9F3">
-  <title>w drogę. — Od podróżników dla podróżników</title>
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #fff9f3;
-      color: #242424;
-      line-height: 1.7;
-    }
-
-    header {
-      padding: 28px 8%;
-      border-bottom: 1px solid #eee2d6;
-      background: #fff;
-    }
-
-    .logo {
-      font-size: 30px;
-      font-weight: 800;
-      letter-spacing: -1.5px;
-    }
-
-    .logo span { color: #f47b20; }
-
-    main {
-      max-width: 850px;
-      margin: 0 auto;
-      padding: 90px 24px;
-      text-align: center;
-    }
-
-    .badge {
-      display: inline-block;
-      padding: 8px 18px;
-      border-radius: 30px;
-      background: #fff0e2;
-      color: #c65a0e;
-      font-weight: 600;
-    }
-
-    h1 {
-      font-size: clamp(38px, 7vw, 64px);
-      letter-spacing: -2px;
-      line-height: 1.15;
-      margin: 28px 0;
-    }
-
-    p {
-      font-size: 18px;
-      color: #666;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 16px;
-      margin-top: 40px;
-    }
-
-    a.button {
-      padding: 15px 25px;
-      background: #242424;
-      color: white;
-      text-decoration: none;
-      border-radius: 14px;
-      font-weight: 600;
-    }
-
-    a.button.secondary {
-      background: white;
-      color: #242424;
-      border: 1px solid #e8ded4;
-    }
-
-    footer {
-      text-align: center;
-      padding: 35px 20px;
-      color: #777;
-      border-top: 1px solid #eee2d6;
-    }
-
-    footer a { color: #c65a0e; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8fc">
+  <title>w drogę. — Prywatność i pomoc</title>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-  <header>
-    <div class="logo">w drogę<span>.</span></div>
-  </header>
-
+  <header><a class="logo" href="./">w drogę<span>.</span></a></header>
   <main>
-    <div class="badge">Definitely Studio</div>
-
-    <h1>Świat czeka.<br>Ruszaj w drogę<span style="color:#f47b20">.</span></h1>
-
-    <p>
-      Od podróżników dla podróżników.
-    </p>
-
-    <p>
-      Odkrywaj wyjątkowe miejsca, planuj własne podróże
-      i poznawaj świat na swoich zasadach.
-    </p>
-
-    <div class="links">
-      <a class="button" href="privacy/">
-        Polityka prywatności
-      </a>
-
-      <a class="button secondary" href="delete-account/">
-        Usunięcie konta
-      </a>
-    </div>
+    <h1>Prywatność i pomoc</h1>
+    <p>Informacje o danych i koncie w aplikacji „w drogę.”.</p>
+    <nav aria-label="Dokumenty">
+      <a class="button" href="privacy/">Polityka prywatności</a>
+      <a class="button" href="delete-account/">Usuwanie konta i danych</a>
+    </nav>
+    <p>Kontakt z administratorem <a href="mailto:definitelystudios@gmail.com">definitelystudios@gmail.com</a>.</p>
   </main>
-
-  <footer>
-    <p>© Definitely Studio — w drogę.</p>
-    <p>
-      Kontakt:
-      <a href="mailto:definitelystudios@gmail.com">
-        definitelystudios@gmail.com
-      </a>
-    </p>
-  </footer>
-
+  <footer>Definitely Studio · w drogę.</footer>
 </body>
 </html>
